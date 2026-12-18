@@ -4,8 +4,7 @@
 
 Built for **facial motion capture (mocap)**, headrig setups, and external USB UVC cameras — record crisp, drop-free `.mp4` takes locally on your Android phone, start/stop remotely from your PC, auto-transfer recordings with SHA-256 verification, and stream ultra-low-latency video to a Windows Virtual Webcam.
 
-Created by **Artem Danylov** — [artdanylov.com](https://artdanylov.com/) · [Buy me a coffee](https://artdanylov.com/donate)
-
+Created by **Artem Danylov** — [artdanylov.com](https://artdanylov.com/)
 ---
 
 ## Features
